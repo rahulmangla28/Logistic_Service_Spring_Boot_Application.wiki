@@ -1,0 +1,1 @@
+Welcome to the Logistic_Service_Spring_Boot_Application wiki!
