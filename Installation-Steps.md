@@ -5,7 +5,7 @@
 
 # Steps to install PostgreSQL
 
-1. Download and Install Spring Tool Suite [Version-16](https://www.postgresql.org/download/windows/).
+1. Download and Install PostgreSQL [Version-16](https://www.postgresql.org/download/windows/).
 2. Click on the [link](https://www.geeksforgeeks.org/install-postgresql-on-windows/) and follow the mentioned steps to configure PostgreSQL database on your system.
 
 # Steps to install Postman
